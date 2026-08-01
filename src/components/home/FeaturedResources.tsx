@@ -8,8 +8,7 @@ export function FeaturedResources({ locale }: { locale: string }) {
   const t = useTranslations("home");
   const isAr = locale === "ar";
 
-  const basePath = "/madar";
-  const pdfPath = `${basePath}/madar-whitepaper-2026.pdf`;
+  const pdfPath = "/madar-whitepaper-2026.pdf";
 
   return (
     <section className="py-24 lg:py-32 bg-white">
